@@ -347,7 +347,7 @@ export default function NewTextTranslationBook() {
                             />
                         </Grid2>
                     </Grid2>
-                    <FormGroup>
+                    <FormGroup sx={{ display: 'none' }}>
                         <FormControlLabel
                             control={
                                 <Checkbox

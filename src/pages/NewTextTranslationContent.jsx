@@ -352,7 +352,7 @@ export default function NewBibleContent() {
                                         }}
                                     />
                                 </Grid2>
-                                <FormGroup>
+                                <FormGroup sx={{ display: 'none' }}>
                                     <FormControlLabel
                                         control={
                                             <Checkbox
